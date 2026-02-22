@@ -1,0 +1,1660 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="متجر الجلابيات السودانية - أفضل تشكيلة من الجلابيات الأصيلة">
+    <title>متجر اللبيس السوداني | Elegant Sudanese</title>
+
+    <!-- Google Fonts - Arabic & English -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ============================================
+         HEADER SECTION
+         ============================================ -->
+    <header class="header">
+        <div class="header__container container">
+            <!-- Logo -->
+            <a href="/" class="header__logo" aria-label="الصفحة الرئيسية - متجر الجلابيات السودانية">
+                <img class=".header__logo-icon" src="imgs/logo.png" alt="logo">
+            </a>
+
+            <!-- Search Bar -->
+            <div class="search">
+                <form class="search-form" role="search" action="/search" method="GET">
+                    <!-- <label for="search-input" class="visually-hidden" data-i18n="search.label">البحث عن منتجات</label> -->
+                    <input type="search" id="search-input" class="search-form__input" name="q"
+                        placeholder="ابحث عن جلابية..." data-i18n-placeholder="search.placeholder" autocomplete="off">
+                    <button type="submit" class="search-form__btn" aria-label="بحث" data-i18n-aria="search.button">
+                        <svg class="search-form__icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Header Actions -->
+            <div class="header__actions">
+                <!-- Language Toggle -->
+                <button type="button" class="lang-toggle" id="lang-toggle" aria-label="تغيير اللغة إلى الإنجليزية"
+                    data-i18n-aria="lang.toggle">
+                    <svg class="lang-toggle__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
+                    </svg>
+                    <span class="lang-toggle__text" data-i18n="lang.current">EN</span>
+                </button>
+
+                <!-- Cart Button -->
+                <button type="button" class="cart-btn" id="cart-btn" aria-label="عربة التسوق - 3 عناصر"
+                    data-i18n-aria="cart.button">
+                    <svg class="cart-btn__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                    </svg>
+                    <span class="cart-btn__count" id="cart-count" aria-hidden="true">0</span>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="فتح القائمة"
+                    aria-expanded="false" aria-controls="mobile-nav">
+                    <span class="mobile-menu-btn__line"></span>
+                    <span class="mobile-menu-btn__line"></span>
+                    <span class="mobile-menu-btn__line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================
+         NAVIGATION SECTION
+         ============================================ -->
+    <nav class="nav" role="navigation" aria-label="التنقل الرئيسي">
+        <div class="nav__container container">
+            <!-- Desktop Navigation -->
+            <ul class="nav__list" role="menubar">
+                <li class="nav__item" role="none">
+                    <a href="#" class="nav__link active" role="menuitem" data-i18n="nav.home">
+                        <svg class="nav__link-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                        </svg>
+                        الرئيسية
+                    </a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#" class="nav__link" role="menuitem" data-i18n="nav.men">
+                        <svg class="nav__link-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                        </svg>
+                        رجالي
+                    </a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#" class="nav__link" role="menuitem" data-i18n="nav.women">
+                        <svg class="nav__link-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                        </svg>
+                        نسائي
+                    </a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#" class="nav__link" role="menuitem" data-i18n="nav.kids">
+                        <svg class="nav__link-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        أطفال
+                    </a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#" class="nav__link" role="menuitem" data-i18n="nav.offers">
+                        <svg class="nav__link-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
+                        </svg>
+                        عروض
+                        <span class="nav__badge" data-i18n="nav.sale">خصم</span>
+                    </a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#" class="nav__link" role="menuitem" data-i18n="nav.new">
+                        <svg class="nav__link-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+                        </svg>
+                        وصل حديثاً
+                    </a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#" class="nav__link" role="menuitem" data-i18n="nav.traditional">
+                        <svg class="nav__link-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                        </svg>
+                        جلابيات تراثية
+                    </a>
+                </li>
+            </ul>
+
+            <!-- Mobile Navigation Overlay -->
+            <div class="nav__mobile-overlay" id="mobile-nav-overlay" aria-hidden="true"></div>
+
+            <!-- Mobile Navigation Drawer -->
+            <div class="nav__mobile" id="mobile-nav" aria-hidden="true">
+                <div class="nav__mobile-header">
+                    <span data-i18n="nav.menu">القائمة</span>
+                    <button type="button" class="nav__mobile-close" id="mobile-nav-close" aria-label="إغلاق القائمة">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+                <ul class="nav__mobile-list">
+                    <li>
+                        <a href="#" class="nav__mobile-link active" data-i18n="nav.home">
+                            <svg class="nav__mobile-link-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                            </svg>
+                            الرئيسية
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav__mobile-link" data-i18n="nav.men">
+                            <svg class="nav__mobile-link-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                            </svg>
+                            رجالي
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav__mobile-link" data-i18n="nav.women">
+                            <svg class="nav__mobile-link-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                            </svg>
+                            نسائي
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav__mobile-link" data-i18n="nav.kids">
+                            <svg class="nav__mobile-link-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            أطفال
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav__mobile-link" data-i18n="nav.offers">
+                            <svg class="nav__mobile-link-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
+                            </svg>
+                            عروض
+                            <span class="nav__badge">خصم</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav__mobile-link" data-i18n="nav.new">
+                            <svg class="nav__mobile-link-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+                            </svg>
+                            وصل حديثاً
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav__mobile-link" data-i18n="nav.traditional">
+                            <svg class="nav__mobile-link-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                            </svg>
+                            جلاليب تراثية
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <section class="hero" id="main-content" aria-labelledby="hero-title">
+        <!-- Background decorations -->
+        <div class="hero__pattern" aria-hidden="true"></div>
+        <div class="hero__decoration hero__decoration--1" aria-hidden="true"></div>
+        <div class="hero__decoration hero__decoration--2" aria-hidden="true"></div>
+        <div class="hero__decoration hero__decoration--3" aria-hidden="true"></div>
+
+        <div class="hero__container container">
+            <!-- Hero Content -->
+            <div class="hero__content">
+                <!-- Badge -->
+                <div class="hero__badge">
+                    <svg class="hero__badge-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+                    </svg>
+                    <span data-i18n="hero.badge">تشكيلة جديدة 2024</span>
+                </div>
+
+                <!-- Title -->
+                <h1 class="hero__title" id="hero-title">
+                    <span data-i18n="hero.title.line1">اكتشف أرقى</span>
+                    <br>
+                    <span class="hero__title-highlight" data-i18n="hero.title.line2">الجلاليب السودانية</span>
+                </h1>
+
+                <!-- Description -->
+                <p class="hero__description" data-i18n="hero.description">
+                    تصاميم أصيلة تجمع بين الموروث السوداني العريق والأناقة العصرية.
+                    اختر من بين أفضل الخامات والتطريزات اليدوية الفاخرة.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="hero__buttons">
+                    <a href="#products" class="btn btn--primary">
+                        <span class="btn__text" data-i18n="hero.cta.shop">تسوق الآن</span>
+                        <svg class="btn__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </a>
+                    <a href="#offers" class="btn btn--outline">
+                        <span class="btn__text" data-i18n="hero.cta.offers">عروض اليوم</span>
+                    </a>
+                </div>
+
+                <!-- Stats -->
+                <div class="hero__stats">
+                    <div class="hero__stat">
+                        <span class="hero__stat-value">500+</span>
+                        <span class="hero__stat-label" data-i18n="hero.stats.products">منتج</span>
+                    </div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-value">10K+</span>
+                        <span class="hero__stat-label" data-i18n="hero.stats.customers">عميل</span>
+                    </div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-value">4.9</span>
+                        <span class="hero__stat-label" data-i18n="hero.stats.rating">تقييم</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Image -->
+            <div class="hero__image">
+                <div class="hero__image-wrapper">
+                    <!-- Floating badges -->
+                    <div class="hero__floating hero__floating--1">
+                        <svg class="hero__floating-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                        </svg>
+                        <div class="hero__floating-content">
+                            <span class="hero__floating-value" data-i18n="hero.floating.quality">جودة عالية</span>
+                            <span class="hero__floating-label" data-i18n="hero.floating.qualityDesc">100% قطن</span>
+                        </div>
+                    </div>
+                    <div class="hero__floating hero__floating--2">
+                        <svg class="hero__floating-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <div class="hero__floating-content">
+                            <span class="hero__floating-value" data-i18n="hero.floating.delivery">توصيل سريع</span>
+                            <span class="hero__floating-label" data-i18n="hero.floating.deliveryDesc">خلال 24
+                                ساعة</span>
+                        </div>
+                    </div>
+
+                    <div class="hero__floating hero__floating--3">
+                        <svg class="hero__floating-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                        <div class="hero__floating-content">
+                            <span class="hero__floating-value" data-i18n="hero.floating.guarantee">ضمان</span>
+                            <span class="hero__floating-label" data-i18n="hero.floating.guaranteeDesc">استرجاع
+                                مجاني</span>
+                        </div>
+                    </div>
+
+                    <!-- Image Placeholder -->
+                    <div class="hero__image-placeholder">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+     OUR PRODUCTS SECTION
+     ============================================ -->
+
+     <section class="products" id="products" aria-labelledby="products-title">
+        <div class="products__container container">
+            <!-- Section Header -->
+            <header class="products__header">
+                <span class="products__subtitle" data-i18n="products.subtitle">تشكيلتنا المميزة</span>
+                <h2 class="products__title" id="products-title" data-i18n="products.title">منتجاتنا</h2>
+                <p class="products__description" data-i18n="products.description">
+                    اكتشف مجموعتنا الواسعة من الجلابيات السودانية الأصيلة بتصاميم عصرية وخامات فاخرة
+                </p>
+            </header>
+
+            <!-- Category Filter -->
+            <div class="products__filter" role="tablist" aria-label="تصفية المنتجات حسب الفئة">
+                <button type="button" class="products__filter-btn active" role="tab" aria-selected="true"
+                    aria-controls="products-grid" data-filter="all" data-i18n="products.filter.all">
+                    <svg class="products__filter-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+                    </svg>
+                    الكل
+                </button>
+                <button type="button" class="products__filter-btn" role="tab" aria-selected="false"
+                    aria-controls="products-grid" data-filter="men" data-i18n="products.filter.men">
+                    <svg class="products__filter-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                    </svg>
+                    رجالي
+                </button>
+                <button type="button" class="products__filter-btn" role="tab" aria-selected="false"
+                    aria-controls="products-grid" data-filter="women" data-i18n="products.filter.women">
+                    <svg class="products__filter-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                    </svg>
+                    نسائي
+                </button>
+                <button type="button" class="products__filter-btn" role="tab" aria-selected="false"
+                    aria-controls="products-grid" data-filter="kids" data-i18n="products.filter.kids">
+                    <svg class="products__filter-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    أطفال
+                </button>
+                <button type="button" class="products__filter-btn" role="tab" aria-selected="false"
+                    aria-controls="products-grid" data-filter="traditional" data-i18n="products.filter.traditional">
+                    <svg class="products__filter-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                    </svg>
+                    تراثي
+                </button>
+            </div>
+
+            <!-- Products Count -->
+            <div class="products__count" aria-live="polite">
+                <span class="products__count-number" id="products-count">12</span>
+                <span class="products__count-text" data-i18n="products.count">منتج</span>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products__grid" id="products-grid" role="tabpanel" aria-label="قائمة المنتجات">
+                <!-- Products will be dynamically inserted here -->
+            </div>
+
+            <!-- Empty State -->
+            <div class="products__empty" id="products-empty" hidden>
+                <svg class="products__empty-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                        d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <h3 class="products__empty-title" data-i18n="products.empty.title">لا توجد منتجات</h3>
+                <p class="products__empty-text" data-i18n="products.empty.text">لم نجد منتجات في هذه الفئة</p>
+            </div>
+
+            <!-- Loading State -->
+            <div class="products__loading" id="products-loading" hidden>
+                <div class="products__spinner" aria-label="جاري التحميل">
+                    <span class="visually-hidden">جاري تحميل المنتجات...</span>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="products__actions">
+                <button type="button" class="products__load-more btn btn--outline-primary" id="load-more-btn"
+                    data-i18n="products.loadMore">
+                    <span class="btn__text">عرض المزيد</span>
+                    <svg class="btn__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <template id="product-card-template">
+        <article class="product-card" data-product-id="" data-category="">
+            <!-- Product Image Container -->
+            <div class="product-card__image-container">
+                <!-- Product Badge -->
+                <div class="product-card__badges">
+                    <!-- Badges will be inserted dynamically -->
+                </div>
+
+                <!-- Product Image -->
+                <div class="product-card__image-wrapper">
+                    <img class="product-card__image" src="" alt="" loading="lazy" decoding="async">
+                    <!-- Image Placeholder (shown while loading) -->
+                    <div class="product-card__image-placeholder" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                                d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Hover Actions -->
+                <div class="product-card__actions">
+                    <button type="button" class="product-card__action product-card__action--wishlist"
+                        aria-label="إضافة إلى المفضلة" data-action="wishlist">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                        </svg>
+                    </button>
+                    <button type="button" class="product-card__action product-card__action--quickview"
+                        aria-label="عرض سريع" data-action="quickview">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                        </svg>
+                    </button>
+                    <button type="button" class="product-card__action product-card__action--compare" aria-label="مقارنة"
+                        data-action="compare">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product Info -->
+            <div class="product-card__info">
+                <!-- Category -->
+                <span class="product-card__category"></span>
+
+                <!-- Product Name -->
+                <h3 class="product-card__name">
+                    <a href="#" class="product-card__link"></a>
+                </h3>
+
+                <!-- Rating -->
+                <div class="product-card__rating" aria-label="التقييم">
+                    <div class="product-card__stars">
+                        <!-- Stars will be inserted dynamically -->
+                    </div>
+                    <span class="product-card__rating-count"></span>
+                </div>
+
+                <!-- Price -->
+                <div class="product-card__price-container">
+                    <span class="product-card__price"></span>
+                    <span class="product-card__price-old"></span>
+                </div>
+
+                <!-- Add to Cart Button -->
+                <button type="button" class="product-card__cart-btn" data-action="add-to-cart">
+                    <svg class="product-card__cart-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                    </svg>
+                    <span class="product-card__cart-text" data-i18n="products.addToCart">أضف للسلة</span>
+                </button>
+            </div>
+        </article>
+    </template>
+
+    <!-- Quick View Modal -->
+    <div class="quickview-modal" id="quickview-modal" role="dialog" aria-modal="true" aria-labelledby="quickview-title"
+        hidden>
+        <div class="quickview-modal__overlay" data-action="close-modal"></div>
+        <div class="quickview-modal__content">
+            <button type="button" class="quickview-modal__close" data-action="close-modal" aria-label="إغلاق">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                    aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+
+            <div class="quickview-modal__body">
+                <!-- Modal content will be dynamically inserted -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true">
+        <!-- Toast notifications will be inserted here -->
+    </div>
+
+
+
+
+
+
+    <!-- ============================================
+     OFFER SECTION
+     ============================================ -->
+     <section class="offers" id="offers" aria-labelledby="offers-title">
+        <!-- Background Elements -->
+        <div class="offers__bg" aria-hidden="true">
+            <div class="offers__bg-pattern"></div>
+            <div class="offers__bg-gradient"></div>
+            <div class="offers__bg-shapes">
+                <div class="offers__shape offers__shape--1"></div>
+                <div class="offers__shape offers__shape--2"></div>
+                <div class="offers__shape offers__shape--3"></div>
+            </div>
+        </div>
+
+        <div class="offers__container container">
+            <!-- Section Header -->
+            <header class="offers__header">
+                <div class="offers__header-badge">
+                    <span class="offers__header-badge-icon">🔥</span>
+                    <span class="offers__header-badge-text" data-i18n="offers.badge">عروض حصرية</span>
+                </div>
+                <h2 class="offers__title" id="offers-title" data-i18n="offers.title">
+                    عروض لا تُفوَّت
+                </h2>
+                <p class="offers__description" data-i18n="offers.description">
+                    استمتع بأفضل العروض والخصومات على تشكيلتنا المميزة من الجلاليب السودانية
+                </p>
+            </header>
+
+            <!-- Main Offer Banner -->
+            <div class="offers__main-banner" id="main-offer-banner">
+                <div class="offers__banner-content">
+                    <!-- Discount Badge -->
+                    <div class="offers__banner-discount">
+                        <span class="offers__banner-discount-value">50%</span>
+                        <span class="offers__banner-discount-label" data-i18n="offers.discountLabel">خصم</span>
+                    </div>
+
+                    <!-- Offer Info -->
+                    <div class="offers__banner-info">
+                        <span class="offers__banner-tag" data-i18n="offers.limitedTime">عرض لفترة محدودة</span>
+                        <h3 class="offers__banner-title" data-i18n="offers.bannerTitle">
+                            تخفيضات نهاية الموسم
+                        </h3>
+                        <p class="offers__banner-text" data-i18n="offers.bannerText">
+                            خصم يصل إلى 50% على جميع الجلاليب الرجالية
+                        </p>
+
+                        <!-- Countdown Timer -->
+                        <div class="offers__countdown" id="main-countdown" role="timer" aria-live="polite">
+                            <div class="offers__countdown-item">
+                                <span class="offers__countdown-value" data-unit="days">00</span>
+                                <span class="offers__countdown-label" data-i18n="offers.days">يوم</span>
+                            </div>
+                            <div class="offers__countdown-separator">:</div>
+                            <div class="offers__countdown-item">
+                                <span class="offers__countdown-value" data-unit="hours">00</span>
+                                <span class="offers__countdown-label" data-i18n="offers.hours">ساعة</span>
+                            </div>
+                            <div class="offers__countdown-separator">:</div>
+                            <div class="offers__countdown-item">
+                                <span class="offers__countdown-value" data-unit="minutes">00</span>
+                                <span class="offers__countdown-label" data-i18n="offers.minutes">دقيقة</span>
+                            </div>
+                            <div class="offers__countdown-separator">:</div>
+                            <div class="offers__countdown-item">
+                                <span class="offers__countdown-value" data-unit="seconds">00</span>
+                                <span class="offers__countdown-label" data-i18n="offers.seconds">ثانية</span>
+                            </div>
+                        </div>
+
+                        <!-- CTA Button -->
+                        <a href="#products" class="offers__banner-cta btn btn--white">
+                            <span class="btn__text" data-i18n="offers.shopNow">تسوق الآن</span>
+                            <svg class="btn__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Offer Image -->
+                    <div class="offers__banner-image">
+                        <div class="offers__banner-image-wrapper">
+                            <img src="imgs/product-4.webp"
+                                alt="عرض خاص على الجلابيات" loading="lazy" class="offers__banner-img">
+                        </div>
+
+                        <!-- Floating Price Tag -->
+                        <div class="offers__price-tag">
+                            <span class="offers__price-tag-old">160 ريال</span>
+                            <span class="offers__price-tag-new">80 ريال</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Claimed Progress -->
+                <div class="offers__claimed">
+                    <div class="offers__claimed-info">
+                        <span class="offers__claimed-icon">🛒</span>
+                        <span class="offers__claimed-text" data-i18n="offers.claimed">تم الحجز</span>
+                        <span class="offers__claimed-value" id="claimed-percentage">78%</span>
+                    </div>
+                    <div class="offers__claimed-bar">
+                        <div class="offers__claimed-progress" style="width: 78%"></div>
+                    </div>
+                    <span class="offers__claimed-hurry" data-i18n="offers.hurry">أسرع! الكمية محدودة</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+        <!-- ============================================
+     FEATURES SECTION
+     ============================================ -->
+     <section class="features" id="features" aria-labelledby="features-title">
+        <div class="features__container container">
+            <!-- Section Header -->
+            <header class="features__header">
+                <span class="features__subtitle" data-i18n="features.subtitle">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                        aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                    </svg>
+                    لماذا تختارنا
+                </span>
+                <h2 class="features__title" id="features-title" data-i18n="features.title">
+                    مميزات تجعلنا الخيار الأفضل
+                </h2>
+                <p class="features__description" data-i18n="features.description">
+                    نلتزم بتقديم أفضل تجربة تسوق لعملائنا الكرام من خلال خدمات متميزة ومنتجات عالية الجودة
+                </p>
+            </header>
+
+            <!-- Features Grid -->
+            <div class="features__grid">
+                <!-- Feature 1: High Quality -->
+                <article class="feature-card" data-feature="quality">
+                    <div class="feature-card__icon-wrapper">
+                        <div class="feature-card__icon-bg"></div>
+                        <div class="feature-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                            </svg>
+                        </div>
+                        <div class="feature-card__icon-ring"></div>
+                    </div>
+                    <div class="feature-card__content">
+                        <h3 class="feature-card__title" data-i18n="features.quality.title">جودة عالية</h3>
+                        <p class="feature-card__text" data-i18n="features.quality.text">
+                            نختار أجود أنواع الأقمشة والخامات لضمان منتجات تدوم طويلاً وتحافظ على رونقها
+                        </p>
+                    </div>
+                    <div class="feature-card__badge" data-i18n="features.quality.badge">100% قطن طبيعي</div>
+                </article>
+
+                <!-- Feature 2: Fast Delivery -->
+                <article class="feature-card" data-feature="delivery">
+                    <div class="feature-card__icon-wrapper">
+                        <div class="feature-card__icon-bg"></div>
+                        <div class="feature-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0" />
+                            </svg>
+                        </div>
+                        <div class="feature-card__icon-ring"></div>
+                    </div>
+                    <div class="feature-card__content">
+                        <h3 class="feature-card__title" data-i18n="features.delivery.title">توصيل سريع</h3>
+                        <p class="feature-card__text" data-i18n="features.delivery.text">
+                            نوصل طلبك إلى باب منزلك خلال 24-48 ساعة
+                        </p>
+                    </div>
+                    <div class="feature-card__badge" data-i18n="features.delivery.badge">توصيل مجاني +500</div>
+                </article>
+
+                <!-- Feature 3: Secure Payment -->
+                <article class="feature-card" data-feature="payment">
+                    <div class="feature-card__icon-wrapper">
+                        <div class="feature-card__icon-bg"></div>
+                        <div class="feature-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                            </svg>
+                        </div>
+                        <div class="feature-card__icon-ring"></div>
+                    </div>
+                    <div class="feature-card__content">
+                        <h3 class="feature-card__title" data-i18n="features.payment.title">دفع آمن</h3>
+                        <p class="feature-card__text" data-i18n="features.payment.text">
+                            نوفر طرق دفع متعددة وآمنة تشمل الدفع عند الاستلام والتحويل البنكي والمحافظ الإلكترونية
+                        </p>
+                    </div>
+                    <div class="feature-card__badge" data-i18n="features.payment.badge">دفع عند الاستلام</div>
+                </article>
+
+                <!-- Feature 4: Easy Returns -->
+                <article class="feature-card" data-feature="returns">
+                    <div class="feature-card__icon-wrapper">
+                        <div class="feature-card__icon-bg"></div>
+                        <div class="feature-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                            </svg>
+                        </div>
+                        <div class="feature-card__icon-ring"></div>
+                    </div>
+                    <div class="feature-card__content">
+                        <h3 class="feature-card__title" data-i18n="features.returns.title">استرجاع سهل</h3>
+                        <p class="feature-card__text" data-i18n="features.returns.text">
+                            سياسة استرجاع مرنة خلال 14 يوماً من الشراء مع استرداد كامل المبلغ دون أي تعقيدات
+                        </p>
+                    </div>
+                    <div class="feature-card__badge" data-i18n="features.returns.badge">14 يوم ضمان</div>
+                </article>
+
+                <!-- Feature 5: Customer Support -->
+                <article class="feature-card" data-feature="support">
+                    <div class="feature-card__icon-wrapper">
+                        <div class="feature-card__icon-bg"></div>
+                        <div class="feature-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z" />
+                            </svg>
+                        </div>
+                        <div class="feature-card__icon-ring"></div>
+                    </div>
+                    <div class="feature-card__content">
+                        <h3 class="feature-card__title" data-i18n="features.support.title">دعم متواصل</h3>
+                        <p class="feature-card__text" data-i18n="features.support.text">
+                            فريق خدمة العملاء متاح على مدار الساعة للإجابة على استفساراتكم ومساعدتكم
+                        </p>
+                    </div>
+                    <div class="feature-card__badge" data-i18n="features.support.badge">24/7 متاح</div>
+                </article>
+
+                <!-- Feature 6: Authentic Products -->
+                <article class="feature-card" data-feature="authentic">
+                    <div class="feature-card__icon-wrapper">
+                        <div class="feature-card__icon-bg"></div>
+                        <div class="feature-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                            </svg>
+                        </div>
+                        <div class="feature-card__icon-ring"></div>
+                    </div>
+                    <div class="feature-card__content">
+                        <h3 class="feature-card__title" data-i18n="features.authentic.title">منتجات ممتازة</h3>
+                        <p class="feature-card__text" data-i18n="features.authentic.text">
+                            تصاميم سودانية تجمع بين التراث العريق والأناقة العصرية بلمسات فنية مميزة
+                        </p>
+                    </div>
+                    <div class="feature-card__badge" data-i18n="features.authentic.badge">صناعة محلية</div>
+                </article>
+            </div>
+
+            <!-- Statistics Section -->
+            <div class="features__stats">
+                <div class="features__stats-bg" aria-hidden="true"></div>
+
+                <!-- Stat 1: Happy Customers -->
+                <div class="features__stat" data-stat="customers">
+                    <div class="features__stat-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <div class="features__stat-content">
+                        <span class="features__stat-value" data-target="10000" data-suffix="+">0</span>
+                        <span class="features__stat-label" data-i18n="features.stats.customers">عميل سعيد</span>
+                    </div>
+                </div>
+
+                <!-- Stat 2: Products -->
+                <div class="features__stat" data-stat="products">
+                    <div class="features__stat-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" />
+                        </svg>
+                    </div>
+                    <div class="features__stat-content">
+                        <span class="features__stat-value" data-target="500" data-suffix="+">0</span>
+                        <span class="features__stat-label" data-i18n="features.stats.products">منتج متنوع</span>
+                    </div>
+                </div>
+
+                <!-- Stat 3: Orders -->
+                <div class="features__stat" data-stat="orders">
+                    <div class="features__stat-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                        </svg>
+                    </div>
+                    <div class="features__stat-content">
+                        <span class="features__stat-value" data-target="25000" data-suffix="+">0</span>
+                        <span class="features__stat-label" data-i18n="features.stats.orders">طلب مكتمل</span>
+                    </div>
+                </div>
+
+                <!-- Stat 4: Rating -->
+                <div class="features__stat" data-stat="rating">
+                    <div class="features__stat-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+                        </svg>
+                    </div>
+                    <div class="features__stat-content">
+                        <span class="features__stat-value" data-target="4.9" data-decimal="true">0</span>
+                        <span class="features__stat-label" data-i18n="features.stats.rating">تقييم العملاء</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust Badges -->
+            <div class="features__trust">
+                <div class="features__trust-item">
+                    <div class="features__trust-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <span class="features__trust-text" data-i18n="features.trust.secure">تسوق آمن %100</span>
+                </div>
+                <div class="features__trust-divider" aria-hidden="true"></div>
+                <div class="features__trust-item">
+                    <div class="features__trust-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+                        </svg>
+                    </div>
+                    <span class="features__trust-text" data-i18n="features.trust.payment">طرق دفع متعددة</span>
+                </div>
+                <div class="features__trust-divider" aria-hidden="true"></div>
+                <div class="features__trust-item">
+                    <div class="features__trust-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <span class="features__trust-text" data-i18n="features.trust.guarantee">ضمان استرداد المال</span>
+                </div>
+                <div class="features__trust-divider" aria-hidden="true"></div>
+                <div class="features__trust-item">
+                    <div class="features__trust-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                        </svg>
+                    </div>
+                    <span class="features__trust-text" data-i18n="features.trust.local">منتجات متميزة</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Background Decoration -->
+        <div class="features__decoration" aria-hidden="true">
+            <div class="features__decoration-pattern"></div>
+            <div class="features__decoration-circle features__decoration-circle--1"></div>
+            <div class="features__decoration-circle features__decoration-circle--2"></div>
+        </div>
+    </section>
+
+
+        <!-- ============================================
+     RATINGS & REVIEWS SECTION
+     ============================================ -->
+     <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+        <div class="reviews__container container">
+            <!-- Section Header -->
+            <header class="reviews__header">
+                <div class="reviews__header-content">
+                    <span class="reviews__subtitle" data-i18n="reviews.subtitle">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                            aria-hidden="true">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                        </svg>
+                        آراء العملاء
+                    </span>
+                    <h2 class="reviews__title" id="reviews-title" data-i18n="reviews.title">
+                        ماذا يقول عملاؤنا
+                    </h2>
+                    <p class="reviews__description" data-i18n="reviews.description">
+                        نفخر بثقة عملائنا الكرام وآرائهم الإيجابية التي تدفعنا للتميز دائماً
+                    </p>
+                </div>
+                <a href="#write-review" class="reviews__write-btn btn btn--outline-primary" data-action="write-review">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                        aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                    </svg>
+                    <span data-i18n="reviews.writeReview">اكتب تقييمك</span>
+                </a>
+            </header>
+
+            <!-- Rating Summary -->
+            <div class="reviews__summary">
+                <!-- Overall Rating -->
+                <div class="reviews__overall">
+                    <div class="reviews__overall-score">
+                        <span class="reviews__overall-value">4.9</span>
+                        <span class="reviews__overall-max">/5</span>
+                    </div>
+                    <div class="reviews__overall-stars" aria-label="تقييم 4.9 من 5 نجوم">
+                        <!-- Stars will be generated by JS -->
+                    </div>
+                    <p class="reviews__overall-count">
+                        <span data-i18n="reviews.basedOn">بناءً على</span>
+                        <strong>2,847</strong>
+                        <span data-i18n="reviews.reviewsCount">تقييم</span>
+                    </p>
+                    <div class="reviews__overall-badge">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                            aria-hidden="true">
+                            <path
+                                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                        <span data-i18n="reviews.verified">تقييمات موثوقة</span>
+                    </div>
+                </div>
+
+                <!-- Rating Breakdown -->
+                <div class="reviews__breakdown">
+                    <h3 class="reviews__breakdown-title visually-hidden" data-i18n="reviews.breakdown">توزيع التقييمات
+                    </h3>
+
+                    <!-- 5 Stars -->
+                    <div class="reviews__breakdown-row" data-rating="5">
+                        <span class="reviews__breakdown-label">5</span>
+                        <svg class="reviews__breakdown-star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                            fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                        </svg>
+                        <div class="reviews__breakdown-bar">
+                            <div class="reviews__breakdown-fill" style="width: 78%"></div>
+                        </div>
+                        <span class="reviews__breakdown-percent">78%</span>
+                    </div>
+
+                    <!-- 4 Stars -->
+                    <div class="reviews__breakdown-row" data-rating="4">
+                        <span class="reviews__breakdown-label">4</span>
+                        <svg class="reviews__breakdown-star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                            fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                        </svg>
+                        <div class="reviews__breakdown-bar">
+                            <div class="reviews__breakdown-fill" style="width: 15%"></div>
+                        </div>
+                        <span class="reviews__breakdown-percent">15%</span>
+                    </div>
+
+                    <!-- 3 Stars -->
+                    <div class="reviews__breakdown-row" data-rating="3">
+                        <span class="reviews__breakdown-label">3</span>
+                        <svg class="reviews__breakdown-star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                            fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                        </svg>
+                        <div class="reviews__breakdown-bar">
+                            <div class="reviews__breakdown-fill" style="width: 5%"></div>
+                        </div>
+                        <span class="reviews__breakdown-percent">5%</span>
+                    </div>
+
+                    <!-- 2 Stars -->
+                    <div class="reviews__breakdown-row" data-rating="2">
+                        <span class="reviews__breakdown-label">2</span>
+                        <svg class="reviews__breakdown-star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                            fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                        </svg>
+                        <div class="reviews__breakdown-bar">
+                            <div class="reviews__breakdown-fill" style="width: 1%"></div>
+                        </div>
+                        <span class="reviews__breakdown-percent">1%</span>
+                    </div>
+
+                    <!-- 1 Star -->
+                    <div class="reviews__breakdown-row" data-rating="1">
+                        <span class="reviews__breakdown-label">1</span>
+                        <svg class="reviews__breakdown-star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                            fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                        </svg>
+                        <div class="reviews__breakdown-bar">
+                            <div class="reviews__breakdown-fill" style="width: 1%"></div>
+                        </div>
+                        <span class="reviews__breakdown-percent">1%</span>
+                    </div>
+                </div>
+
+                <!-- Highlights -->
+                <div class="reviews__highlights">
+                    <h3 class="reviews__highlights-title" data-i18n="reviews.highlights">أبرز الملاحظات</h3>
+                    <div class="reviews__highlights-list">
+                        <div class="reviews__highlight">
+                            <span class="reviews__highlight-emoji">👍</span>
+                            <span class="reviews__highlight-text" data-i18n="reviews.highlight1">جودة ممتازة</span>
+                            <span class="reviews__highlight-count">1,245</span>
+                        </div>
+                        <div class="reviews__highlight">
+                            <span class="reviews__highlight-emoji">📦</span>
+                            <span class="reviews__highlight-text" data-i18n="reviews.highlight2">توصيل سريع</span>
+                            <span class="reviews__highlight-count">987</span>
+                        </div>
+                        <div class="reviews__highlight">
+                            <span class="reviews__highlight-emoji">💰</span>
+                            <span class="reviews__highlight-text" data-i18n="reviews.highlight3">سعر مناسب</span>
+                            <span class="reviews__highlight-count">856</span>
+                        </div>
+                        <div class="reviews__highlight">
+                            <span class="reviews__highlight-emoji">🎨</span>
+                            <span class="reviews__highlight-text" data-i18n="reviews.highlight4">تصاميم جميلة</span>
+                            <span class="reviews__highlight-count">743</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Social Proof -->
+            <div class="reviews__social-proof">
+                <div class="reviews__social-item">
+                    <div class="reviews__social-avatars">
+                        <img src="https://i.pravatar.cc/40?img=1" alt="" loading="lazy" class="reviews__social-avatar">
+                        <img src="https://i.pravatar.cc/40?img=2" alt="" loading="lazy" class="reviews__social-avatar">
+                        <img src="https://i.pravatar.cc/40?img=3" alt="" loading="lazy" class="reviews__social-avatar">
+                        <img src="https://i.pravatar.cc/40?img=4" alt="" loading="lazy" class="reviews__social-avatar">
+                        <span class="reviews__social-more">+2.8K</span>
+                    </div>
+                    <p class="reviews__social-text">
+                        <strong>2,847</strong>
+                        <span data-i18n="reviews.socialProof">عميل راضٍ عن تجربة التسوق</span>
+                    </p>
+                </div>
+                <div class="reviews__social-badges">
+                    <div class="reviews__social-badge">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                        </svg>
+                        <span data-i18n="reviews.badge.verified">تقييمات موثقة</span>
+                    </div>
+                    <div class="reviews__social-badge">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z" />
+                        </svg>
+                        <span data-i18n="reviews.badge.secure">مشتريات آمنة</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Background Decoration -->
+        <div class="reviews__decoration" aria-hidden="true">
+            <div class="reviews__decoration-quote reviews__decoration-quote--1">"</div>
+            <div class="reviews__decoration-quote reviews__decoration-quote--2">"</div>
+        </div>
+    </section>
+
+        <!-- ============================================
+     FOOTER SECTION
+     ============================================ -->
+     <footer class="footer" id="footer" role="contentinfo">
+        <!-- Newsletter Section -->
+        <div class="footer__newsletter">
+            <div class="footer__newsletter-container container">
+                <div class="footer__newsletter-content">
+                    <div class="footer__newsletter-icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                        </svg>
+                    </div>
+                    <div class="footer__newsletter-text">
+                        <h3 class="footer__newsletter-title" data-i18n="footer.newsletter.title">
+                            اشترك في نشرتنا البريدية
+                        </h3>
+                        <p class="footer__newsletter-desc" data-i18n="footer.newsletter.desc">
+                            احصل على أحدث العروض والمنتجات الجديدة مباشرة في بريدك
+                        </p>
+                    </div>
+                </div>
+                <form class="footer__newsletter-form" id="newsletter-form" novalidate>
+                    <div class="footer__newsletter-input-wrapper">
+                        <input type="email" class="footer__newsletter-input" id="newsletter-email" name="email"
+                            placeholder="أدخل بريدك الإلكتروني" data-i18n-placeholder="footer.newsletter.placeholder"
+                            required autocomplete="email" aria-label="البريد الإلكتروني للنشرة البريدية">
+                        <button type="submit" class="footer__newsletter-btn btn btn--primary">
+                            <span data-i18n="footer.newsletter.btn">اشترك الآن</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                            </svg>
+                        </button>
+                    </div>
+                    <span class="footer__newsletter-error" id="newsletter-error" role="alert" hidden></span>
+                    <span class="footer__newsletter-success" id="newsletter-success" role="status" hidden>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                            aria-hidden="true">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" />
+                        </svg>
+                        <span data-i18n="footer.newsletter.success">شكراً لاشتراكك!</span>
+                    </span>
+                </form>
+            </div>
+        </div>
+
+        <!-- Main Footer Content -->
+        <div class="footer__main">
+            <div class="footer__container container">
+                <!-- Brand Column -->
+                <div class="footer__brand">
+                    <a href="/" class="footer__logo" aria-label="الصفحة الرئيسية">
+                        <div class="footer__logo-text">
+                            <span class="footer__logo-name" data-i18n="footer.brand.name"> اللبيس السوداني</span>
+                            <span class="footer__logo-tagline" data-i18n="footer.brand.tagline">تمييز وأناقة</span>
+                        </div>
+                    </a>
+                    <p class="footer__brand-desc" data-i18n="footer.brand.desc">
+                        متجرك المفضل للجلاليب السودانية. نقدم أجود أنواع الأقمشة والتصاميم التراثية والعصرية
+                        بأسعار منافسة.
+                    </p>
+
+                    <!-- Social Links -->
+                    <div class="footer__social">
+                        <span class="footer__social-label" data-i18n="footer.social.follow">تابعنا على:</span>
+                        <div class="footer__social-links">
+                            <a href="https://facebook.com" class="footer__social-link" target="_blank"
+                                rel="noopener noreferrer" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                            </a>
+                            <a href="https://instagram.com" class="footer__social-link" target="_blank"
+                                rel="noopener noreferrer" aria-label="Instagram">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                                </svg>
+                            </a>
+                            <a href="https://twitter.com" class="footer__social-link" target="_blank"
+                                rel="noopener noreferrer" aria-label="X (Twitter)">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                                </svg>
+                            </a>
+                            <a href="https://wa.me/249123456789"
+                                class="footer__social-link footer__social-link--whatsapp" target="_blank"
+                                rel="noopener noreferrer" aria-label="WhatsApp">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                                </svg>
+                            </a>
+                            <a href="https://tiktok.com" class="footer__social-link" target="_blank"
+                                rel="noopener noreferrer" aria-label="TikTok">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer__links">
+                    <h4 class="footer__links-title" data-i18n="footer.quickLinks.title">روابط سريعة</h4>
+                    <ul class="footer__links-list">
+                        <li>
+                            <a href="#" class="footer__link" data-i18n="footer.quickLinks.home">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+                                </svg>
+                                الرئيسية
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#products" class="footer__link" data-i18n="footer.quickLinks.products">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l4.59-4.58L18 11l-6 6z" />
+                                </svg>
+                                المنتجات
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#offers" class="footer__link" data-i18n="footer.quickLinks.offers">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.42l9 9c.36.36.86.58 1.41.58.55 0 1.05-.22 1.41-.59l7-7c.37-.36.59-.86.59-1.41 0-.55-.23-1.06-.59-1.42zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z" />
+                                </svg>
+                                العروض
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#about" class="footer__link" data-i18n="footer.quickLinks.about">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" />
+                                </svg>
+                                من نحن
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#contact" class="footer__link" data-i18n="footer.quickLinks.contact">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                                </svg>
+                                اتصل بنا
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Categories -->
+                <div class="footer__links">
+                    <h4 class="footer__links-title" data-i18n="footer.categories.title">التصنيفات</h4>
+                    <ul class="footer__links-list">
+                        <li>
+                            <a href="#men" class="footer__link" data-i18n="footer.categories.men">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z" />
+                                </svg>
+                                جلاليب رجالية
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#women" class="footer__link" data-i18n="footer.categories.women">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z" />
+                                </svg>
+                                عبايات نسائية
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#kids" class="footer__link" data-i18n="footer.categories.kids">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M13 2v8h8c0-4.42-3.58-8-8-8zm6.32 13.89C20.37 14.54 21 12.84 21 11H6.44l-.95-2H2v2h2.22s1.89 4.07 2.12 4.42c-1.1.59-1.84 1.75-1.84 3.08C4.5 20.43 6.07 22 8 22c1.76 0 3.22-1.3 3.46-3h2.08c.24 1.7 1.7 3 3.46 3 1.93 0 3.5-1.57 3.5-3.5 0-1.04-.46-1.97-1.18-2.61zM8 20c-.83 0-1.5-.67-1.5-1.5S7.17 17 8 17s1.5.67 1.5 1.5S8.83 20 8 20zm9 0c-.83 0-1.5-.67-1.5-1.5S16.17 17 17 17s1.5.67 1.5 1.5S17.83 20 17 20z" />
+                                </svg>
+                                جلاليب أطفال
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#accessories" class="footer__link" data-i18n="footer.categories.accessories">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z" />
+                                </svg>
+                                الإكسسوارات
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#new" class="footer__link" data-i18n="footer.categories.new">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" />
+                                </svg>
+                                وصل حديثاً
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Customer Service -->
+                <div class="footer__links">
+                    <h4 class="footer__links-title" data-i18n="footer.service.title">خدمة العملاء</h4>
+                    <ul class="footer__links-list">
+                        <li>
+                            <a href="#faq" class="footer__link" data-i18n="footer.service.faq">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M11 18h2v-2h-2v2zm1-16C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm0-14c-2.21 0-4 1.79-4 4h2c0-1.1.9-2 2-2s2 .9 2 2c0 2-3 1.75-3 5h2c0-2.25 3-2.5 3-5 0-2.21-1.79-4-4-4z" />
+                                </svg>
+                                الأسئلة الشائعة
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#shipping" class="footer__link" data-i18n="footer.service.shipping">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z" />
+                                </svg>
+                                الشحن والتوصيل
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#returns" class="footer__link" data-i18n="footer.service.returns">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M19 8l-4 4h3c0 3.31-2.69 6-6 6-1.01 0-1.97-.25-2.8-.7l-1.46 1.46C8.97 19.54 10.43 20 12 20c4.42 0 8-3.58 8-8h3l-4-4zM6 12c0-3.31 2.69-6 6-6 1.01 0 1.97.25 2.8.7l1.46-1.46C15.03 4.46 13.57 4 12 4c-4.42 0-8 3.58-8 8H1l4 4 4-4H6z" />
+                                </svg>
+                                الإرجاع والاستبدال
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#size-guide" class="footer__link" data-i18n="footer.service.sizeGuide">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M21 6H3c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 10H3V8h2v4h2V8h2v4h2V8h2v4h2V8h2v4h2V8h2v8z" />
+                                </svg>
+                                دليل المقاسات
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#privacy" class="footer__link" data-i18n="footer.service.privacy">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z" />
+                                </svg>
+                                سياسة الخصوصية
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#terms" class="footer__link" data-i18n="footer.service.terms">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
+                                </svg>
+                                الشروط والأحكام
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer__contact">
+                    <h4 class="footer__links-title" data-i18n="footer.contact.title">تواصل معنا</h4>
+                    <ul class="footer__contact-list">
+                        <li class="footer__contact-item">
+                            <div class="footer__contact-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                                </svg>
+                            </div>
+                            <div class="footer__contact-info">
+                                <span class="footer__contact-label" data-i18n="footer.contact.address">العنوان:</span>
+                                <address class="footer__contact-value" data-i18n="footer.contact.addressValue">
+                                    الرياض - شارع غبيرا العام
+                                </address>
+                            </div>
+                        </li>
+                        <li class="footer__contact-item">
+                            <div class="footer__contact-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                                </svg>
+                            </div>
+                            <div class="footer__contact-info">
+                                <span class="footer__contact-label" data-i18n="footer.contact.phone">الهاتف:</span>
+                                <a href="tel:+249123456789" class="footer__contact-value footer__contact-link"
+                                    dir="ltr">
+                                    +249 123 456 789
+                                </a>
+                            </div>
+                        </li>
+                        <li class="footer__contact-item">
+                            <div class="footer__contact-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                                </svg>
+                            </div>
+                            <div class="footer__contact-info">
+                                <span class="footer__contact-label" data-i18n="footer.contact.email">البريد:</span>
+                                <a href="mailto:info@sudanjalabiyas.com"
+                                    class="footer__contact-value footer__contact-link">
+                                    info@sudanjalabiyas.com
+                                </a>
+                            </div>
+                        </li>
+                        <li class="footer__contact-item">
+                            <div class="footer__contact-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" />
+                                </svg>
+                            </div>
+                            <div class="footer__contact-info">
+                                <span class="footer__contact-label" data-i18n="footer.contact.hours">ساعات العمل:</span>
+                                <span class="footer__contact-value" data-i18n="footer.contact.hoursValue">
+                                    السبت - الخميس: 9 ص - 9 م
+                                </span>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <!-- Payment Methods -->
+                    <div class="footer__payment">
+                        <span class="footer__payment-label" data-i18n="footer.payment.label">طرق الدفع:</span>
+                        <div class="footer__payment-methods">
+                            <div class="footer__payment-method" title="Visa">
+                                <svg viewBox="0 0 48 48" aria-label="Visa">
+                                    <rect width="48" height="48" rx="6" fill="#1A1F71" />
+                                    <path
+                                        d="M19.5 31h-3.2l2-12.3h3.2l-2 12.3zm13.7-12c-.6-.2-1.6-.5-2.8-.5-3.1 0-5.3 1.6-5.3 3.9 0 1.7 1.5 2.6 2.7 3.2 1.2.6 1.6 1 1.6 1.5 0 .8-1 1.2-1.9 1.2-1.3 0-1.9-.2-3-.6l-.4-.2-.4 2.5c.7.3 2.1.6 3.5.6 3.3 0 5.4-1.6 5.4-4 0-1.3-.8-2.4-2.6-3.2-1.1-.5-1.7-1-1.7-1.5 0-.5.6-1 1.7-1 1 0 1.7.2 2.3.4l.3.1.4-2.4zm8.1 0h-2.4c-.8 0-1.3.2-1.7 1l-4.7 11.3h3.3l.7-1.8h4c.1.4.4 1.8.4 1.8h2.9l-2.5-12.3zm-3.8 8c.3-.7 1.3-3.4 1.3-3.4l.4-1 .2.9.7 3.5h-2.6zm-19.6-8l-3 8.4-.3-1.6c-.6-1.9-2.3-4-4.3-5l2.8 10.6h3.3l5-12.4h-3.5z"
+                                        fill="white" />
+                                </svg>
+                            </div>
+                            <div class="footer__payment-method" title="Mastercard">
+                                <svg viewBox="0 0 48 48" aria-label="Mastercard">
+                                    <rect width="48" height="48" rx="6" fill="#000" />
+                                    <circle cx="18" cy="24" r="10" fill="#EB001B" />
+                                    <circle cx="30" cy="24" r="10" fill="#F79E1B" />
+                                    <path
+                                        d="M24 16.8c2.4 1.8 4 4.6 4 7.7s-1.6 5.9-4 7.7c-2.4-1.8-4-4.6-4-7.7s1.6-5.9 4-7.7z"
+                                        fill="#FF5F00" />
+                                </svg>
+                            </div>
+                            <div class="footer__payment-method" title="Apple Pay">
+                                <svg viewBox="0 0 48 48" aria-label="Apple Pay">
+                                    <rect width="48" height="48" rx="6" fill="#000" />
+                                    <path
+                                        d="M16.5 16c-.9 0-1.7.8-1.7 1.7v12.6c0 .9.8 1.7 1.7 1.7h15c.9 0 1.7-.8 1.7-1.7V17.7c0-.9-.8-1.7-1.7-1.7h-15zm3.2 3.5c.5-.6 1.3-1 2-.9.1.8-.2 1.6-.7 2.2-.5.6-1.2 1-2 1-.1-.8.3-1.7.7-2.3zm1.8 2.7c1.1 0 1.6.7 2.4.7s1.3-.7 2.5-.7c1 0 1.9.5 2.4 1.4-2.1 1.2-1.8 4.2.4 5-.3.8-.8 1.6-1.4 2.2-.6.7-1.2 1.3-2.1 1.3s-1.2-.5-2.2-.5c-1 0-1.4.5-2.2.5-.9 0-1.5-.6-2.1-1.3-1.4-1.6-2.4-4.5-1-6.5.5-.8 1.4-1.3 2.3-1.4.8 0 1.6.5 2.2.5.5 0 1.1-.5 2.2-.5-.8-.2-1.6.3-2.4.3z"
+                                        fill="#fff" />
+                                </svg>
+                            </div>
+                            <div class="footer__payment-method" title="Bank Transfer">
+                                <svg viewBox="0 0 48 48" aria-label="Bank Transfer">
+                                    <rect width="48" height="48" rx="6" fill="#4CAF50" />
+                                    <path
+                                        d="M24 12l-12 8h24l-12-8zm-10 10v10h4v-10h-4zm8 0v10h4v-10h-4zm8 0v10h4v-10h-4zm-18 12v2h24v-2H12z"
+                                        fill="white" />
+                                </svg>
+                            </div>
+                            <div class="footer__payment-method" title="Cash on Delivery">
+                                <svg viewBox="0 0 48 48" aria-label="Cash on Delivery">
+                                    <rect width="48" height="48" rx="6" fill="#FF9800" />
+                                    <path
+                                        d="M24 14c-5.5 0-10 4.5-10 10s4.5 10 10 10 10-4.5 10-10-4.5-10-10-10zm1 15h-2v-2h2v2zm0-4h-2v-6h2v6z"
+                                        fill="white" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer__bottom">
+            <div class="footer__bottom-container container">
+                <p class="footer__copyright">
+                    <span data-i18n="footer.copyright.text">© 2026 اللبيس السوداني. جميع الحقوق محفوظة.</span>
+                </p>
+
+                <!-- Language Reminder -->
+                <div class="footer__language">
+                    <span class="footer__language-label" data-i18n="footer.language.label">اللغة:</span>
+                    <button type="button" class="footer__language-btn" id="footer-lang-toggle" aria-label="تغيير اللغة">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                            aria-hidden="true">
+                            <path
+                                d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z" />
+                        </svg>
+                        <span class="footer__language-current" id="footer-current-lang">العربية</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                            class="footer__language-arrow" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </button>
+
+                    <!-- Language Dropdown -->
+                    <div class="footer__language-dropdown" id="footer-lang-dropdown" hidden>
+                        <button type="button" class="footer__language-option" data-lang="ar">
+                            <span class="footer__language-flag">🇸🇩</span>
+                            <span>العربية</span>
+                            <svg class="footer__language-check" viewBox="0 0 24 24" fill="currentColor" hidden>
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" />
+                            </svg>
+                        </button>
+                        <button type="button" class="footer__language-option" data-lang="en">
+                            <span class="footer__language-flag">🇬🇧</span>
+                            <span>English</span>
+                            <svg class="footer__language-check" viewBox="0 0 24 24" fill="currentColor" hidden>
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Back to Top -->
+                <button type="button" class="footer__back-to-top" id="back-to-top" aria-label="العودة للأعلى">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M5 10l7-7m0 0l7 7m-7-7v18" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="footer__decoration" aria-hidden="true">
+            <div class="footer__decoration-pattern"></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
